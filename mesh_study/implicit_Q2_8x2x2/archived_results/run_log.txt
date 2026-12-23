@@ -1,0 +1,9 @@
+Implicit loop runtime = 11.857214 seconds
+Implicit average per step = 2.964304e-02 seconds
+Implicit method runtime = 12.699769 seconds
+Results saved to: /mnt/e/phd/Dynamic/Implicit_partial_Rayleigh_damping/finite_element_results.csv
+Runtime summary saved to: /mnt/e/phd/Dynamic/Implicit_partial_Rayleigh_damping/runtime_summary.csv
+Implicit program runtime = 0 minutes and 12.87 seconds
+Implicit method runtime = 12.699769 seconds
+Implicit loop runtime = 11.857214 seconds
+Implicit average per step = 2.964304e-02 seconds
