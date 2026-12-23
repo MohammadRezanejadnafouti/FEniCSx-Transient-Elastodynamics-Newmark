@@ -1,0 +1,17 @@
+omega_max = 600991.115246644
+critical time step = 3.327836217976715e-06
+safe time-step limit = 2.9950525961790436e-06
+safety factor = 0.9
+selected time step = 2.9950432034982106e-06
+minimum stable steps = 667768
+selected number of steps = 667770
+omega_max*dt = 1.799994355082271
+Explicit loop runtime = 140.456385 seconds
+Explicit average per step = 2.103365e-04 seconds
+Explicit method runtime = 140.574123 seconds
+Results saved to: /mnt/e/phd/Dynamic/Explicit_partial_Rayleigh_damping/finite_element_results.csv
+Runtime summary saved to: /mnt/e/phd/Dynamic/Explicit_partial_Rayleigh_damping/runtime_summary.csv
+Explicit program runtime = 2 minutes and 39.63 seconds
+Explicit method runtime = 140.574123 seconds
+Explicit loop runtime = 140.456385 seconds
+Explicit average per step = 2.103365e-04 seconds
