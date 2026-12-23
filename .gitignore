@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.vtu
+*.pvtu
+*.pvd
+*.h5
+*.xdmf
+*.bp/
+**/paraview/
+**/results/
+# Preserve deliberately archived implicit source CSVs.
+finite_element_results.csv
+!**/archived_results/finite_element_results.csv
